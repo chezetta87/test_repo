@@ -3,3 +3,4 @@ testcase title: some title
 steps to reproduce:1,2,3
 testcase 2
 info about testcase2
+testcase3
